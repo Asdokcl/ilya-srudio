@@ -172,7 +172,7 @@ footer {
     font-size: 13px;
 }
 
-@media (max-widrh: 700px) {
+@media (max-width: 700px) {
     .hero {
     padding: 120px 5% 60px;
 }
@@ -375,7 +375,7 @@ footer {
     line-height: 1.6;
 }
 
- @media (max-widrh: 700px) {
+ @media (max-width: 700px) {
     .portfolio-list {
         grid-template-columns: 1fr;
     }
@@ -475,7 +475,7 @@ max-width: 280px;
     font-size: 11px;
     letter-spacing: 0.5px;
 }
-@media (max-widrh: 700px) {}
+@media (max-width: 700px) {}
     .hero-benefits {
         flex-direction: column;
         gap: 5px;
