@@ -619,7 +619,7 @@ max-width: 280px;
     letter-spacing: 0.3px;
 }
 /* МОБИЛЬНАЯ ВЕРСИЯ */
-max-width: 768px {
+@media (max-width: 768px) {
 
     html, body {
         width: 100%;
